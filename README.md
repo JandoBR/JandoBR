@@ -1,8 +1,6 @@
 ### Hi, I'm Jando 👋
 
-<p align="center">
-  <img src="assets/terminal.svg" alt="Last-year systems and computing engineering student in Colombia. Thesis: a cybersecurity compliance platform for NIST CSF 2.0. Mostly Rust and Python; TypeScript and Flutter when there is a UI. Self-hosts on NixOS, containers and CI." width="700">
-</p>
+<img src="assets/terminal.svg" alt="Last-year systems and computing engineering student in Colombia. Thesis: a cybersecurity compliance platform for NIST CSF 2.0. Mostly Rust and Python; TypeScript and Flutter when there is a UI. Self-hosts on NixOS, containers and CI." width="700">
 
 #### Pinned
 
@@ -15,6 +13,4 @@
 
 What I build runs on my own server, declared in one NixOS flake.
 
-<p align="center">
-  <img src="assets/homelab.svg" alt="Homelab architecture: Tailscale and SWAG (nginx with TLS) in front of docker compose stacks, with Pocket ID for sign-in; a mergerfs disk pool backed up to a ZFS mirror." width="860">
-</p>
+<img src="assets/homelab.svg" alt="Homelab architecture: Tailscale and SWAG (nginx with TLS) in front of docker compose stacks, with Pocket ID for sign-in; a mergerfs disk pool backed up to a ZFS mirror." width="860">
