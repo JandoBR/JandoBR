@@ -1,8 +1,7 @@
 ### Hi, I'm Jando 👋
 
 <img src="assets/terminal.svg" alt="Last-year systems and computing engineering student in Colombia. Thesis: a cybersecurity compliance platform for NIST CSF 2.0. Mostly Rust and Python; TypeScript and Flutter when there is a UI. Self-hosts on NixOS, containers and CI." width="700">
-
-#### Pinned
+<h4>Pinned</h4>
 
 - 📊 [HaBytes](https://github.com/JandoBR/habytes) — self-hosted habit tracker: Rust server, Flutter web and Android apps, home-screen widget
 - 📄 [Lab Report Consolidator](https://github.com/JandoBR/lab-report-consolidator) — Rust/Tauri desktop app built for an environmental consultancy: extracts result tables from lab-report PDFs, computes water-quality indices and biogas emissions, checks the values against Colombian legal limits, and exports to Excel
