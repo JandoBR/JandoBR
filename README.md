@@ -1,6 +1,6 @@
 ### Hi, I'm Jando 👋
 
-<img src="assets/terminal.svg" alt="Last-year systems and computing engineering student in Colombia. Graduation project: a cybersecurity compliance platform for NIST CSF 2.0. Mostly Rust and Python; TypeScript and Flutter when there is a UI. Self-hosts on NixOS, containers and CI." width="700">
+<img src="assets/terminal.svg?v=2" alt="Last-year systems and computing engineering student in Colombia. Graduation project: a cybersecurity compliance platform for NIST CSF 2.0. Mostly Rust and Python; TypeScript and Flutter when there is a UI. Self-hosts on NixOS, containers and CI." width="700">
 <h4>Pinned</h4>
 
 - 🛡️ [PF-NIST-PLATFORM](https://github.com/JandoBR/PF-NIST-PLATFORM) — graduation project: cybersecurity maturity platform mapping Terraform, Ansible, docs and events to NIST CSF 2.0, with deterministic scoring plus AI-assisted roadmaps (Python/FastAPI, React, Docker)
