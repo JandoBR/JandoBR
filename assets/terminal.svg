@@ -14,7 +14,7 @@ text{font:15px ui-monospace,Menlo,Consolas,monospace;fill:#c9d1d9}
 <g class="l l1"><text x="20" y="62"><tspan class="pr">jando@nixos</tspan> ~ $ whoami</text></g>
 <g class="l l2"><text x="20" y="88"><tspan class="k">role   </tspan> <tspan class="v">last-year systems &amp; computing eng. student</tspan></text></g>
 <g class="l l3"><text x="20" y="110"><tspan class="k">where  </tspan> <tspan class="v">colombia</tspan></text></g>
-<g class="l l4"><text x="20" y="132"><tspan class="k">thesis </tspan> <tspan class="v">NIST CSF 2.0 compliance platform</tspan></text></g>
+<g class="l l4"><text x="20" y="132"><tspan class="k">graduation project </tspan> <tspan class="v">NIST CSF 2.0 compliance platform</tspan></text></g>
 <g class="l l5"><text x="20" y="154"><tspan class="k">stack  </tspan> <tspan class="v">rust · python · typescript · flutter</tspan></text></g>
 <g class="l l6"><text x="20" y="176"><tspan class="k">host   </tspan> <tspan class="v">nixos · containers · ci</tspan></text></g>
 <g class="l l7"><text x="20" y="212"><tspan class="pr">jando@nixos</tspan> ~ $ <tspan class="cur">█</tspan></text></g>
